@@ -34,7 +34,7 @@ Cellular handover provides a useful conceptual analogy. In LTE radio-resource co
 
 The analogy is not a direct equivalence. Radio handover compares signal measurements between cells, whereas authentication compares evidence about identity. False acceptance and false rejection have different security and usability consequences, and an authentication state may persist while the evidence source is missing or irregular. Furthermore, the time scale of the ExtraSensory data used in this study is approximately one observation per minute, not the much shorter measurement intervals used in cellular mobility management. The study therefore tests the general decision principle rather than transferring cellular parameter values.
 
-Prior continuous-authentication research has already explored temporal trust, thresholding, score fusion and confidence accumulation. Mondal and Bours (2015a, 2015b) examined combinations of fusion, threshold setting, score boosting and static or dynamic trust models, and developed action-based evaluation measures for continuous authentication. Mondal and Bours (2017) proposed a dynamic trust model for keystroke and mouse biometrics. Kiyani et al. (2020) used alert and final thresholds within a recurrent confidence model. More recent work has also applied smoothing and temporal fusion to continuous authentication (Zeeshan et al., 2025), while Fonseca et al. (2026) proposed a dual-state Markov framework with unidirectional transitions and adaptive verification windows. Thus, neither temporal decision logic nor threshold separation is claimed as a new idea in this paper.
+Prior continuous-authentication research has already explored temporal trust, thresholding, score fusion and confidence accumulation. Bours and Mondal (2015) developed action-based evaluation measures for continuous authentication, while Mondal and Bours (2015) examined combinations of fusion, threshold setting, score boosting and static or dynamic trust models. Mondal and Bours (2017) proposed a dynamic trust model for keystroke and mouse biometrics. Kiyani et al. (2020) used alert and final thresholds within a recurrent confidence model. More recent work has also applied smoothing and temporal fusion to continuous authentication (Zeeshan et al., 2025), while Fonseca et al. (2026) proposed a dual-state Markov framework with unidirectional transitions and adaptive verification windows. Thus, neither temporal decision logic nor threshold separation is claimed as a new idea in this paper.
 
 The narrower question is whether a handover-inspired margin provides an incremental benefit when added to dwell, once both mechanisms operate on the same underlying authentication scores and are selected under the same calibration rule. The study decomposes the margin and dwell components in a factorial decision-layer design. This isolates the effect of the decision policy from changes in the upstream classifier.
 
@@ -370,7 +370,11 @@ The evidence therefore does not justify treating a handover-inspired margin as a
 
 ## References
 
+Aseres, A. K., Beyene, A. M., & Tegegne, L. K. (2026). Mobile touch dynamics-based user classification using machine learning and fusion techniques. *Journal of Cyber Security, 8*(1), 559–576. https://doi.org/10.32604/jcs.2026.086559
+
 Allano, L., Dorizzi, B., & Garcia-Salicetti, B. (2010). Tuning cost and performance in multi-biometric systems: A novel and consistent view of fusion strategies based on the Sequential Probability Ratio Test (SPRT). *Pattern Recognition Letters, 31*(9), 884–890. https://doi.org/10.1016/j.patrec.2010.01.028
+
+Chhibbar, L. D., Bhatia, A., & Wang, S. (2026). Privacy-preserving biometric continuous authentication: A comprehensive review. *Journal on Information Security, 2026*, Article 24. https://doi.org/10.1186/s13635-026-00243-9
 
 Baldwin, J. R., Pingault, J.-B., Schoeler, T., Sallis, H. M., & Munafò, M. R. (2022). Protecting against researcher bias in secondary data analysis: Challenges and potential solutions. *European Journal of Epidemiology, 37*(1), 1–10. https://doi.org/10.1007/s10654-021-00839-0
 
@@ -384,11 +388,13 @@ Georgiev, M., Eberz, S., Turner, H., Lovisotto, G., & Martinovic, I. (2022). Com
 
 Kapoor, S., & Narayanan, A. (2023). Leakage and the reproducibility crisis in machine-learning-based science. *Patterns, 4*(9), 100804. https://doi.org/10.1016/j.patter.2023.100804
 
+Li, Z., Liu, G., Chen, Y., Wang, Q., Zhao, X., & Zhang, Y. (2026). TCTAuth: Triple convolutional transformer-based continuous authentication on smartphones. *Applied Soft Computing, 191*, 114669. https://doi.org/10.1016/j.asoc.2026.114669
+
 Kiyani, A. T., Lasebae, A., Ali, K., Ur Rehman, M., & Haq, B. (2020). Continuous user authentication featuring keystroke dynamics based on robust recurrent confidence model and ensemble learning approach. *IEEE Access, 8*, 156177–156189. https://doi.org/10.1109/ACCESS.2020.3019467
 
 Mahbub, U., Komulainen, J., Ferreira, D., & Chellappa, R. (2019). Continuous authentication of smartphones based on application usage. *IEEE Transactions on Biometrics, Behavior, and Identity Science, 1*(3), 165–180. https://doi.org/10.1109/TBIOM.2019.2918307
 
-Mondal, S., & Bours, P. (2015a). A computational approach to the continuous authentication biometric system. *Information Sciences, 304*, 28–53. https://doi.org/10.1016/j.ins.2014.12.045
+Mondal, S., & Bours, P. (2015). A computational approach to the continuous authentication biometric system. *Information Sciences, 304*, 28–53. https://doi.org/10.1016/j.ins.2014.12.045
 
 Mondal, S., & Bours, P. (2017). A study on continuous authentication using a combination of keystroke and mouse biometrics. *Neurocomputing, 230*, 1–22. https://doi.org/10.1016/j.neucom.2016.11.031
 
