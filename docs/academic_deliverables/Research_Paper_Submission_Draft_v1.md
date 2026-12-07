@@ -372,7 +372,7 @@ The evidence therefore does not justify treating a handover-inspired margin as a
 
 Aseres, A. K., Beyene, A. M., & Tegegne, L. K. (2026). Mobile touch dynamics-based user classification using machine learning and fusion techniques. *Journal of Cyber Security, 8*(1), 559–576. https://doi.org/10.32604/jcs.2026.086559
 
-Allano, L., Dorizzi, B., & Garcia-Salicetti, B. (2010). Tuning cost and performance in multi-biometric systems: A novel and consistent view of fusion strategies based on the Sequential Probability Ratio Test (SPRT). *Pattern Recognition Letters, 31*(9), 884–890. https://doi.org/10.1016/j.patrec.2010.01.028
+Allano, L., Dorizzi, B., & Garcia-Salicetti, S. (2010). Tuning cost and performance in multi-biometric systems: A novel and consistent view of fusion strategies based on the Sequential Probability Ratio Test (SPRT). *Pattern Recognition Letters, 31*(9), 884–890. https://doi.org/10.1016/j.patrec.2010.01.028
 
 Chhibbar, L. D., Bhatia, A., & Wang, S. (2026). Privacy-preserving biometric continuous authentication: A comprehensive review. *Journal on Information Security, 2026*, Article 24. https://doi.org/10.1186/s13635-026-00243-9
 
@@ -380,7 +380,7 @@ Baldwin, J. R., Pingault, J.-B., Schoeler, T., Sallis, H. M., & Munafò, M. R. (
 
 Bours, P., & Mondal, S. (2015). Performance evaluation of continuous authentication systems. *IET Biometrics, 4*, 220–226. https://doi.org/10.1049/iet-bmt.2014.0070
 
-Eberz, S., Rasmussen, K. B., Lenders, V., & Martinovic, I. (2017). Evaluating behavioral biometrics for continuous authentication: Challenges and metrics. In *Proceedings of the 2017 ACM Asia Conference on Computer and Communications Security* (pp. 709–720). https://doi.org/10.1145/3052973.3053032
+Eberz, S., Rasmussen, K. B., Lenders, V., & Martinovic, I. (2017). Evaluating behavioral biometrics for continuous authentication: Challenges and metrics. In *Proceedings of the 2017 ACM Asia Conference on Computer and Communications Security* (pp. 386–399). https://doi.org/10.1145/3052973.3053032
 
 Fonseca, A., Atreya, U., Belman, A. K., & Chen, F. S. (2026). VIGIL: Verifying identity via gated intermittent likelihoods for continuous biometric authentication. *arXiv preprint* arXiv:2607.16651. https://doi.org/10.48550/arXiv.2607.16651
 
