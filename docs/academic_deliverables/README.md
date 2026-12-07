@@ -94,3 +94,7 @@ The manuscript is a complete research-paper draft grounded in the latest Stage 2
 - **Backups:** *Pervasive and Mobile Computing*; *IEEE Access*.
 - **Author instructions:** https://link.springer.com/journal/13635/submission-guidelines/research-article
 - **Status:** Venue selected; manuscript remains a draft and has not been submitted. Author/ethics declarations, journal formatting, reference conversion and final reproducibility checks remain outstanding.
+
+## Journal-targeted full research article (7 December 2026)
+
+The full-length journal-targeted paper is `Journal_on_Information_Security_Research_Article.md` (Research Article, *Journal on Information Security*). It preserves the original empirical record and negative primary findings. The earlier `Research_Paper_Submission_Draft_v1.md` remains unchanged as the prior draft. Author identity/affiliation and corresponding email are not verified from inspected sources; placeholders are retained rather than inferred. This is an academic paper deliverable, not a claim of completed journal submission.
