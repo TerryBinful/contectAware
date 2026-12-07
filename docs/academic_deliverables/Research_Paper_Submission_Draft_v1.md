@@ -5,8 +5,6 @@
 **Affiliation:** [Department, institution]  
 **Corresponding author:** [Email address]  
 **Manuscript type:** Original research article  
-**Version:** Submission-oriented research draft, v1  
-**Evidence cut-off:** 7 December 2026
 
 ---
 
@@ -411,26 +409,3 @@ Vaizman, Y., Ellis, K., & Lanckriet, G. (2017). Recognizing detailed human conte
 Zeeshan, N., Bakyt, M., Moradpoor, N., & La Spada, L. (2025). Continuous authentication in resource-constrained devices via biometric and environmental fusion. *Sensors, 25*(18), 5711. https://doi.org/10.3390/s25185711
 
 3rd Generation Partnership Project. (2024). *E-UTRA; Radio Resource Control (RRC); Protocol specification* (ETSI TS 136 331 V18.2.0; 3GPP TS 36.331, Release 18). European Telecommunications Standards Institute.
-
----
-
-## Repository provenance
-
-The manuscript is grounded in the repository's current Stage 2 v2 materials, particularly:
-
-- `docs/Stage2/PREREGISTRATION_v2.md`
-- `docs/Stage2/V2_RESULTS.md`
-- `docs/Stage2/V2_FORENSIC_AUDIT_AND_PLAN.md`
-- `docs/Stage2/CITATIONS_VERIFIED.md`
-- `docs/Stage2/LITERATURE_VERIFICATION.md`
-- `docs/Stage2/tables/tables.md`
-- `experiment_Files/Stage2/results/dataset_audit/DATASET_AUDIT_REPORT.md`
-- `experiment_Files/Stage2/results/mechanism_comparison_v2/analysis/primary/primary_tests.csv`
-- `experiment_Files/Stage2/results/mechanism_comparison_v2/analysis/factorial/response_surface.csv`
-- `experiment_Files/Stage2/results/mechanism_comparison_v2/analysis/families/mechanism_metrics.csv`
-- `experiment_Files/Stage2/results/mechanism_comparison_v2/analysis/secondary/score_validity_summary.json`
-- `experiment_Files/Stage2/src/decision_v2.py`
-- `experiment_Files/Stage2/src/protocol.py`
-- `experiment_Files/Stage2/src/benchmark.py`
-
-The manuscript should be regenerated from the final immutable repository release after the author metadata, ethics determination, funding and competing-interest declarations, target journal and final citation formatting have been confirmed.
