@@ -16,7 +16,7 @@
 
 ## Journal-specific requirements
 
-- [ ] Target journal and article type selected.
+- [x] Target journal and article type selected: *Journal on Information Security* (Springer Nature), Research Article (7 December 2026).
 - [ ] Scope and recent articles checked for fit.
 - [ ] Word limit, abstract structure, keyword count and reference style applied.
 - [ ] Figure/table count, resolution and file format checked.
@@ -49,3 +49,19 @@
 ## Deliverable formats
 
 The authoritative editable manuscript is the Markdown file in this directory. A journal-formatted Word document should be generated after the target journal and author/declaration details are confirmed, so that the formatting is not immediately invalidated by journal-specific requirements.
+
+## Verified target-journal requirements (7 December 2026)
+
+Official Research Article instructions: https://link.springer.com/journal/13635/submission-guidelines/research-article
+
+- [ ] Supply title page with full author names, institutional addresses and corresponding author.
+- [ ] Provide 3–10 keywords; avoid citations in the abstract.
+- [ ] Apply double spacing, page and line numbering; submit an editable DOCX/RTF/LaTeX manuscript.
+- [ ] Include Introduction, Methods/Experimental, Results, Discussion, Conclusions and a list of abbreviations where used.
+- [ ] Include a Declarations heading with Availability of data and materials, Competing interests, Funding, Authors' contributions and Acknowledgements; retain headings and use 'Not applicable' when appropriate.
+- [ ] Convert author-date citations to the journal's illustrated reference format and verify references.
+- [ ] Document LLM assistance appropriately in Methods, following journal authorship and disclosure instructions; do not list an LLM as an author.
+- [ ] Check final figure/table specifications, dataset licensing and immutable code/data availability.
+- [ ] Check APC funding or waiver eligibility at submission. The publisher lists GBP 1,090 / USD 1,590 / EUR 1,290, subject to applicable taxes and acceptance-date pricing.
+
+The journal choice is confirmed, but publication readiness and acceptance are not implied.
