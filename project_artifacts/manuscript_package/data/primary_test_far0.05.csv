@@ -1,0 +1,10 @@
+Quantity,cell_H vs cell_D,cell_H vs cell_M
+Participants paired,30,24
+"Excess transitions per sequence, H vs comparator",0.203 vs 0.332,0.237 vs 0.436
+"Paired difference, mean (median)",−0.129 (0.000),−0.199 (0.000)
+Wilcoxon W; p; Holm p,199.0; 0.475; 0.688,117.5; 0.344; 0.688
+C1 fewer excess transitions,**not met**,**not met**
+FRR difference [95% CI],"+0.074 [0.032, 0.119]","+0.030 [−0.008, 0.069]"
+C2 FRR non-inferior (upper bound < +0.02),**not met**,**not met**
+Detection-failure difference [95% CI],"0.000 [0.000, 0.000]","−0.007 [−0.021, 0.000]"
+C3 detection failure non-inferior,met,met

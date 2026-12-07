@@ -1,0 +1,15 @@
+# File index
+
+## research_summaries/
+- PUTTING_THOUGHTS_TOGETHER (.md, .docx): motivation, difficulty, approach and result, impact, following the lecturer's template.
+- COMPARATIVE_ANALYSIS (.md, .docx): six-column table; research papers first, then white papers.
+- RESEARCH_SUMMARY, CONCEPTUAL_FRAMEWORK, HANDOVER_ANALOGY, EVIDENCE_AND_LIMITATIONS, RESEARCH_EVOLUTION (.md, .docx).
+- paper_summaries/: 75 per-paper summaries (.md) with an INDEX.md; Word copies in paper_summaries/docx/.
+
+## project_artifacts/
+- manuscript_package/: manuscript (docx, PDF), Additional file 1, Journal_Selection_Report, QA_Report, figures/, data/ (see PROVENANCE.md), code/.
+- REFERENCE_REGISTER.md: references, corrections, dropped and unidentified items.
+- FILE_INDEX.md: this file.
+
+## Status
+Manuscript not submitted. GitHub push blocked in this session (403, network filter); files are saved in Project Files.
