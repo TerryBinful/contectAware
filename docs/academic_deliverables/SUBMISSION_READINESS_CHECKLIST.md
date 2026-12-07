@@ -65,3 +65,7 @@ Official Research Article instructions: https://link.springer.com/journal/13635/
 - [ ] Check APC funding or waiver eligibility at submission. The publisher lists GBP 1,090 / USD 1,590 / EUR 1,290, subject to applicable taxes and acceptance-date pricing.
 
 The journal choice is confirmed, but publication readiness and acceptance are not implied.
+
+## Journal-targeted full research article (7 December 2026)
+
+The full-length journal-targeted paper is `Journal_on_Information_Security_Research_Article.md` (Research Article, *Journal on Information Security*). It preserves the original empirical record and negative primary findings. The earlier `Research_Paper_Submission_Draft_v1.md` remains unchanged as the prior draft. Author identity/affiliation and corresponding email are not verified from inspected sources; placeholders are retained rather than inferred. This is an academic paper deliverable, not a claim of completed journal submission.
