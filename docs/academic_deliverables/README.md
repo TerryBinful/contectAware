@@ -85,4 +85,12 @@ All files in this directory are initial templates. Paper-specific entries, syste
 - **Final submission checklist:** [SUBMISSION_READINESS_CHECKLIST.md](SUBMISSION_READINESS_CHECKLIST.md)
 - **Internal evidence map:** [MANUSCRIPT_PROVENANCE.md](MANUSCRIPT_PROVENANCE.md)
 
-The manuscript is a complete research-paper draft grounded in the latest Stage 2 v2 repository evidence. It is not yet a journal-formatted final submission: author metadata, institutional ethics determination, funding/conflict declarations, target journal and immutable release details require confirmation.
+The manuscript is a complete research-paper draft grounded in the latest Stage 2 v2 repository evidence. It is not yet a journal-formatted final submission: author metadata, institutional ethics determination, funding/conflict declarations, immutable release details and author declarations require confirmation. The selected target is *Journal on Information Security* (Springer Nature), Research Article.
+
+## Selected publication venue (7 December 2026)
+
+- **Primary target:** *Journal on Information Security* (Springer Nature; formerly *EURASIP Journal on Information Security*).
+- **Article type:** Research Article.
+- **Backups:** *Pervasive and Mobile Computing*; *IEEE Access*.
+- **Author instructions:** https://link.springer.com/journal/13635/submission-guidelines/research-article
+- **Status:** Venue selected; manuscript remains a draft and has not been submitted. Author/ethics declarations, journal formatting, reference conversion and final reproducibility checks remain outstanding.
