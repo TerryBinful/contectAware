@@ -7,7 +7,7 @@
 - paper_summaries/: 75 per-paper summaries (.md) with an INDEX.md; Word copies in paper_summaries/docx/.
 
 ## project_artifacts/
-- manuscript_package/: manuscript (docx, PDF), Additional file 1, Journal_Selection_Report, QA_Report, figures/, data/ (see PROVENANCE.md), code/.
+- manuscript_package/: Manuscript_JINS_Handover_Margin_v3 (docx, PDF; built from the repository's v3 reconciled draft), V3_RECONCILIATION.md, RAW_OUTPUT_VERIFICATION.md, superseded_v2/ (earlier build; QA_Report.docx describes that v2 build and has not been regenerated for v3), Additional file 1, Journal_Selection_Report, QA_Report, figures/, data/ (see PROVENANCE.md), code/.
 - REFERENCE_REGISTER.md: references, corrections, dropped and unidentified items.
 - FILE_INDEX.md: this file.
 
