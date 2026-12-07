@@ -83,5 +83,6 @@ All files in this directory are initial templates. Paper-specific entries, syste
 
 - **Submission-oriented research manuscript:** [Research_Paper_Submission_Draft_v1.md](Research_Paper_Submission_Draft_v1.md)
 - **Final submission checklist:** [SUBMISSION_READINESS_CHECKLIST.md](SUBMISSION_READINESS_CHECKLIST.md)
+- **Internal evidence map:** [MANUSCRIPT_PROVENANCE.md](MANUSCRIPT_PROVENANCE.md)
 
 The manuscript is a complete research-paper draft grounded in the latest Stage 2 v2 repository evidence. It is not yet a journal-formatted final submission: author metadata, institutional ethics determination, funding/conflict declarations, target journal and immutable release details require confirmation.
