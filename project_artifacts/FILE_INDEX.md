@@ -12,4 +12,4 @@
 - FILE_INDEX.md: this file.
 
 ## Status
-Manuscript not submitted. GitHub push blocked in this session (403, network filter); files are saved in Project Files.
+Manuscript not submitted. Files are saved in Project Files and mirrored on the project-files-upload branch of the GitHub repository.
