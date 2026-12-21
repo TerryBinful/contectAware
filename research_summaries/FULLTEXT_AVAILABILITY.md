@@ -1,10 +1,9 @@
 # Full-text availability for the abstract-only papers
 
-This file reports, for each paper whose summary rests on an abstract or bibliographic record, whether full text could be obtained. Checked with open-access look-ups and direct fetches. Five papers moved from abstract-only to full text in this round: 26 (Roy 2014), 34 (Both 2023), 47 (Mahfouz 2017), 57 (Bakker 2020) and 66 (Parvan 2026). That leaves 34 abstract-only summaries (41 of 75 now rest on full text).
+This file reports, for each paper whose summary rests on an abstract or bibliographic record, whether full text could be obtained. Checked with open-access look-ups and direct fetches. Six papers moved from abstract-only to full text in this round: 03 (Kiyani 2020), 26 (Roy 2014), 34 (Both 2023), 47 (Mahfouz 2017), 57 (Bakker 2020) and 66 (Parvan 2026). That leaves 33 abstract-only summaries (42 of 75 now rest on full text).
 
 | # | Paper | Year | Role | Availability | Note |
 |---|---|---|---|---|---|
-| 03 | Continuous User Authentication Featuring Keystroke Dynamics Based on Robust Recurrent Confidence Model and Ensemble Learning Approach | 2020 | Experiment (dual-threshold comparison arm) | Open access, not retrieved | The IEEE PDF is blocked to automated readers. The Middlesex repository page gave only the abstract. A repository PDF may exist; download it manually. |
 | 04 | A study on continuous authentication using a combination of keystroke and mouse biometrics | 2017 | Experiment (trust-model comparison arm) | Not open access | Paywalled (Unpaywall: closed). Needs institutional access. |
 | 05 | A computational approach to the continuous authentication biometric system | 2015 | Experiment (closest prior comparison) | Not open access | Paywalled (Unpaywall: closed). Needs institutional access. |
 | 06 | Tuning cost and performance in multi-biometric systems: A novel and consistent view of fusion strategies based on the Sequential Probability Ratio Test (SPRT) | 2010 | Experiment (SPRT comparison arm) | Not open access | Paywalled (Unpaywall: closed). Needs institutional access. |
