@@ -4,6 +4,8 @@ This folder contains 13 corrected, individually editable Microsoft Word summarie
 
 ## Downloads
 
+- **[Download all 14 reviewed Word documents (ZIP)](Reviewed_Literature_Documents.zip)**
+
 - [Comparative literature audit](00_Literature_Verification_and_Comparative_Review.docx)
 - [01_zeeshan2025 reviewed summary](01_zeeshan2025_reviewed.docx)
 - [05_mondal2015 reviewed summary](05_mondal2015_reviewed.docx)
