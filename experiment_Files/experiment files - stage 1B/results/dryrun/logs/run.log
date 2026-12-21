@@ -1,0 +1,6 @@
+=== STAGE 2 === Stage 2 PRIMARY - regular-cadence cohort, unseen impostors, feature-group ablation | started 2026-09-17 21:55:43
+schema OK: 60 participants x 225 features
+participants: 31 regular (primary), 29 fragmented (secondary only)
+impostor pools: fit=24 calib=12 test=24 (disjoint)
+planned runs: 372 = 31 users x 6 feature sets x 2 models
+DRY RUN: audit complete, no models trained.
