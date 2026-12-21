@@ -14,3 +14,15 @@ Source: `experiment_Files/Stage2/results/mechanism_comparison_v2/analysis/` on `
 Not re-checked here: Table 2 and Tables S1 to S4 (FAR 0.03 and 0.07 outputs), Table 5 (paired differences), Table 6 and the F3/F7 AUC values. These remain verified only against the draft.
 
 Note: the repository also holds `docs/Stage2/14_PAPER_DRAFT_v3_RECONCILED.md` (about 4,500 words), which is newer than the v2 draft the manuscript was built from. It was not reconciled with the manuscript in this pass, and it uses the word "preregistered", which the manuscript deliberately avoids.
+
+## Addendum: further checks against the frozen outputs
+
+These items were previously listed as not re-checked. They were recomputed from the frozen analysis output files.
+
+- Ties in Section 4.2: 20 of 30 tied against dwell only (6 favour margin + dwell, 4 favour dwell); 13 of 24 tied against margin only (7 and 4). Matches.
+- 124 of 173 instantaneous test sequences with no excess transition. Matches.
+- 20 of 30 participants had any excess transition, so 10 had none; top-five share 65.6% (generated table). Matches.
+- AUC fell for 30 participants, unchanged for 1, rose for 0. Matches.
+- No-SPRT subset contains 25 participants. Matches.
+- Table 2 matches the generated response-surface table row by row.
+- Rank correlations 0.84, 0.89, 0.81, 0.89 match the generated rank table (quoted, not recomputed).
