@@ -29,7 +29,7 @@ One summary per paper, using the lecturer's Summaries File template (Title, Auth
 | 23 | [mahbub2019](23_mahbub2019.md) | Continuous Authentication of Smartphones Based on Application Usage | 2019 | Research | 3 | full_text | V |
 | 24 | [shen2017](24_shen2017.md) | Performance Analysis of Multi-Motion Sensor Behavior for Active Smartphone Authentication | 2018 | Research | 3 | abstract_or_record | P |
 | 25 | [vaizman2018](25_vaizman2018.md) | Context Recognition In-the-Wild: Unified Model for Multi-Modal Sensors and Multi-Label Classification | 2018 | Research | 3 | abstract_or_record | V |
-| 26 | [roy2014](26_roy2014.md) | An HMM-based behavior modeling approach for continuous mobile authentication | 2014 | Research | 3 | abstract_or_record | V |
+| 26 | [roy2014](26_roy2014.md) | An HMM-based behavior modeling approach for continuous mobile authentication | 2014 | Research | 3 | full_text | V |
 | 27 | [demsar2006](27_demsar2006.md) | Statistical Comparisons of Classifiers over Multiple Data Sets | 2006 | Research | 3 | full_text | V |
 | 28 | [hu2026](28_hu2026.md) | Privacy-Preserving Continuous Authentication of Smartphone Users via Secret Sharing | 2026 | Research | 4 | abstract_or_record | V |
 | 29 | [sasikumar2026](29_sasikumar2026.md) | LSTM-based ensemble models for keystroke dynamics authentication: integrating explainable AI for transparency | 2026 | Research | 4 | full_text | V |
@@ -37,7 +37,7 @@ One summary per paper, using the lecturer's Summaries File template (Title, Auth
 | 31 | [li2024](31_li2024.md) | SNNAuth: Sensor-Based Continuous Authentication on Smartphones Using Spiking Neural Networks | 2024 | Research | 4 | abstract_or_record | V |
 | 32 | [shen2023](32_shen2023.md) | IncreAuth: Incremental-Learning-Based Behavioral Biometric Authentication on Smartphones | 2024 | Research | 4 | abstract_or_record | V |
 | 33 | [zhao2024](33_zhao2024.md) | Multi-motion sensor behavior based continuous authentication on smartphones using gated two-tower transformer fusion networks | 2024 | Research | 4 | abstract_or_record | V |
-| 34 | [both2023](34_both2023.md) | A Federated Learning Approach for Authentication and User Identification based on Behavioral Biometrics | 2023 | Research | 4 | abstract_or_record | V |
+| 34 | [both2023](34_both2023.md) | A Federated Learning Approach for Authentication and User Identification based on Behavioral Biometrics | 2023 | Research | 4 | full_text | V |
 | 35 | [longterm2023](35_longterm2023.md) | On the Long-Term Effects of Continuous Keystroke Authentication: Keeping User Frustration Low through Behavior Adaptation | 2023 | Research | 4 | abstract_or_record | V |
 | 36 | [rasnayaka2023](36_rasnayaka2023.md) | Re-evaluating Keystroke Dynamics for Continuous Authentication | 2023 | Research | 4 | abstract_or_record | P |
 | 37 | [rayani2022](37_rayani2022.md) | Continuous user authentication on smartphone via behavioral biometrics: a survey | 2023 | Research | 4 | abstract_or_record | V |
@@ -50,7 +50,7 @@ One summary per paper, using the lecturer's Summaries File template (Title, Auth
 | 44 | [stylios2021](44_stylios2021.md) | Behavioral biometrics & continuous user authentication on mobile devices: A survey | 2021 | Research | 4 | abstract_or_record | V |
 | 45 | [dahia2020](45_dahia2020.md) | Continuous authentication using biometrics: An advanced review | 2020 | Research | 4 | abstract_or_record | V |
 | 46 | [ellavarason2020](46_ellavarason2020.md) | Touch-dynamics based Behavioural Biometrics on Mobile Devices – A Review from a Usability and Performance Perspective | 2020 | Research | 4 | abstract_or_record | V |
-| 47 | [mahfouz2017](47_mahfouz2017.md) | A survey on behavioral biometric authentication on smartphones | 2017 | Research | 4 | abstract_or_record | V |
+| 47 | [mahfouz2017](47_mahfouz2017.md) | A survey on behavioral biometric authentication on smartphones | 2017 | Research | 4 | full_text | V |
 | 48 | [perelli2025](48_perelli2025.md) | Unintended Identification in HAR Systems: Evaluating Privacy Risks | 2025 | Research | 5 | abstract_or_record | P |
 | 49 | [zulkifli2025](49_zulkifli2025.md) | A Systematic Literature Review on Continuous Authentication in Zero Trust Architecture for Business | 2025 | Research | 5 | abstract_or_record | P |
 | 50 | [larracy2022](50_larracy2022.md) | Information Leakage in Performance Evaluation of Pressure-Based Gait Biometric Recognition Systems | 2022 | Research | 5 | abstract_or_record | V |
@@ -60,7 +60,7 @@ One summary per paper, using the lecturer's Summaries File template (Title, Auth
 | 54 | [fridman2014](54_fridman2014.md) | Active Authentication on Mobile Devices via Stylometry, Application Usage, Web Browsing, and GPS Location | 2017 | Research | 5 | full_text | V |
 | 55 | [marano2006](55_marano2006.md) | Cross-Layer Design of Sequential Detectors in Sensor Networks | 2006 | Research | 5 | full_text | V |
 | 56 | [hardwicke2023](56_hardwicke2023.md) | Reducing bias, increasing transparency and calibrating confidence with preregistration | 2023 | Research | 6 | abstract_or_record | V |
-| 57 | [bakker2018](57_bakker2018.md) | Ensuring the quality and specificity of preregistrations | 2020 | Research | 6 | abstract_or_record | P |
+| 57 | [bakker2018](57_bakker2018.md) | Ensuring the quality and specificity of preregistrations | 2020 | Research | 6 | full_text | P |
 | 58 | [nosek2018](58_nosek2018.md) | The preregistration revolution | 2018 | Research | 6 | full_text | V |
 | 59 | [vanderwalt2011](59_vanderwalt2011.md) | The NumPy array: a structure for efficient numerical computation | 2011 | Research | 6 | full_text | V |
 | 60 | [chawla2002](60_chawla2002.md) | SMOTE: Synthetic Minority Over-sampling Technique | 2002 | Research | 6 | full_text | V |
@@ -69,7 +69,7 @@ One summary per paper, using the lecturer's Summaries File template (Title, Auth
 | 63 | [su2024](63_su2024.md) | Open-Set Biometrics: Beyond Good Closed-Set Models | 2024 | White/preprint/standard/book | 2 | full_text | P |
 | 64 | [tgpp38331](64_tgpp38331.md) | NR; Radio Resource Control (RRC) protocol specification | 2018 | White/preprint/standard/book | 2 | abstract_or_record | P |
 | 65 | [han2026](65_han2026.md) | Design and Application of a Multi-Modal Continuous Identity Authentication System for Complex Sports Scenarios | 2026 | White/preprint/standard/book | 3 | abstract_or_record | P |
-| 66 | [parvan2026](66_parvan2026.md) | ECG-biometrics-bench: A Unified Framework for Reproducible Benchmarking of ECG Biometrics | 2026 | White/preprint/standard/book | 3 | abstract_or_record | V |
+| 66 | [parvan2026](66_parvan2026.md) | ECG-biometrics-bench: A Unified Framework for Reproducible Benchmarking of ECG Biometrics | 2026 | White/preprint/standard/book | 3 | full_text | V |
 | 67 | [michel2025](67_michel2025.md) | DP-SPRT: Differentially Private Sequential Probability Ratio Tests | 2025 | White/preprint/standard/book | 3 | full_text | V |
 | 68 | [tgpp36331](68_tgpp36331.md) | LTE; Evolved Universal Terrestrial Radio Access (E-UTRA); Radio Resource Control (RRC); Protocol specification | 2021 | White/preprint/standard/book | 3 | abstract_or_record | V |
 | 69 | [nist](69_nist.md) | EWMA Control Charts | 0 | White/preprint/standard/book | 3 | full_text | V |
